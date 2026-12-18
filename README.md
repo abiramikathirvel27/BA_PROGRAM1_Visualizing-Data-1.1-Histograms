@@ -1,1 +1,23 @@
 # BA_PROGRAM1_Visualizing-Data-1.1-Histograms
+Dataset	
+Student	Marks
+S1	35
+S2	42
+S3	48
+S4	50
+S5	53
+S6	55
+S7	58
+S8	62
+S9	65
+S10	68
+S11	70
+S12	72
+S13	75
+S14	78
+S15	82
+S16	88
+S17	90
+S18	95
+S19	57
+S20	63
